@@ -1,5 +1,11 @@
 # Change Log
 
+## 3.10.2
+
+### Patch Changes
+
+- [#700](https://github.com/mdx-js/eslint-mdx/pull/700) [`972986d`](https://github.com/mdx-js/eslint-mdx/commit/972986d8cbc93c079127a99c2f8af451b3499ab0) Thanks [@renovate](https://github.com/apps/renovate)! - Support both `unified-engine` v11 and v12.
+
 ## 3.10.1
 
 ### Patch Changes
