@@ -64,7 +64,7 @@
     "remark-stringify": "^11.0.0",
     "synckit": "^0.12.3",
     "unified": "^11.0.5",
-    "unified-engine": "^12.0.0",
+    "unified-engine": "^11.2.2 || ^12.0.0",
     "unist-util-visit": "^5.1.0",
     "unist-util-visit-parents": "^6.0.0",
     "vfile": "^6.0.3"
