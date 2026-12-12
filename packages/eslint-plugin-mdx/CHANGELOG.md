@@ -1,5 +1,12 @@
 # Change Log
 
+## 3.10.2
+
+### Patch Changes
+
+- Updated dependencies [[`972986d`](https://github.com/mdx-js/eslint-mdx/commit/972986d8cbc93c079127a99c2f8af451b3499ab0)]:
+  - eslint-mdx@3.10.2
+
 ## 3.10.1
 
 ### Patch Changes
