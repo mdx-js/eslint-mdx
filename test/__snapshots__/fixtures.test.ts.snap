@@ -99,7 +99,7 @@ exports[`fixtures lint code blocks should work as expected: code-blocks/470.mdx 
 [
   {
     "column": 3,
-    "endColumn": 23,
+    "endColumn": 25,
     "endLine": 3,
     "line": 3,
     "message": "Identifier 'im_not_camel_case_oops' is not in camel case.",
@@ -109,7 +109,7 @@ exports[`fixtures lint code blocks should work as expected: code-blocks/470.mdx 
   },
   {
     "column": 3,
-    "endColumn": 23,
+    "endColumn": 25,
     "endLine": 3,
     "line": 3,
     "message": "Expected an assignment or function call and instead saw an expression.",

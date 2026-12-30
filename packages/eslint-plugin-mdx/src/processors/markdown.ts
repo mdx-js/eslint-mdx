@@ -434,7 +434,14 @@ function adjustBlock(block: CodeBlock) {
 
     // istanbul ignore if
     if (Number.isSafeInteger(message.endLine)) {
-      out.endLine = message.endLine - leadingCommentLines + blockStart
+      const endLineInCode = message.endLine - leadingCommentLines
+
+      out.endLine = endLineInCode + blockStart
+
+      // istanbul ignore if
+      if (Number.isSafeInteger(message.endColumn) && endLineInCode < block.rangeMap.length) {
+        out.endColumn = message.endColumn + block.rangeMap[endLineInCode].indent
+      }
     }
 
     // istanbul ignore if
