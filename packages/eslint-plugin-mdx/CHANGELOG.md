@@ -1,5 +1,13 @@
 # Change Log
 
+## 3.10.3
+
+### Patch Changes
+
+- [#703](https://github.com/mdx-js/eslint-mdx/pull/703) [`553487a`](https://github.com/mdx-js/eslint-mdx/commit/553487a3e969cae2db85a52107f159acc8acc577) Thanks [@ZhenyangZent](https://github.com/ZhenyangZent)! - Adjust `endColumn` by the trimmed line indentation in the markdown code block processor.
+- Updated dependencies []:
+  - eslint-mdx@3.10.3
+
 ## 3.10.2
 
 ### Patch Changes
